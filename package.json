@@ -1,0 +1,21 @@
+{
+  "name": "ai-hot-topic-monitor",
+  "version": "1.0.0",
+  "description": "AI 实时热点监控系统 - 第一时间获取AI热点",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["ai", "hot-topics", "monitor", "agent"],
+  "author": "HAHN",
+  "license": "MIT"
+}
